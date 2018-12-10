@@ -1,0 +1,1 @@
+![](https://github.com/gokhangg/spectrum_analyzer_STM32F407/blob/master/photos/50Hz_noisy_input.jpg)
